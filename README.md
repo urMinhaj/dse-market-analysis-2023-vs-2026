@@ -28,3 +28,18 @@ An end-to-end **ETL, Data Cleaning, and Exploratory Data Analysis (EDA)** projec
 ## Tech Stack
 - **Python:** Pandas, NumPy, Matplotlib, Seaborn
 - **Environment:** Google Colab
+
+## 📊 Interactive Power BI Dashboard
+
+To visualize the structural market shifts between 2023 and 2026, I built an interactive Power BI dashboard using the cleaned dataset (`master_eod_adjusted_clean`).
+
+![DSE Market Analysis Dashboard](Screenshot%202026-12-18%20033307.png)
+
+### Key Features & DAX Measures
+- **KPI Overview:** Tracks `Active Stocks` (508), `Trading Days` (175), `Avg Close Price` (127.92), and `Avg Daily Volatility %` (2.73).
+- **Volatility Comparison:** Clustered column chart showing intraday volatility jumping from **1.9% (2023)** to **4.0% (2026)**.
+- **Price Trend:** Monthly average close price line chart comparing both periods.
+- **Volume Breakdown:** Top 10 most traded tickers/sectors (Bar Chart) and a liquidity Treemap led by Insurance, Pharmaceuticals & Chemicals, and IT Sector.
+- **Interactive Slicers:** Filter the entire dashboard dynamically by **Year (2023 / 2026)**.
+
+> 💡 **How to view interactively:** Download the `.pbix` file from this repository and open it with Power BI Desktop.
